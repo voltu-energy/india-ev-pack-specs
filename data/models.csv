@@ -1,0 +1,115 @@
+model_id,maker,model,segment,warranty_source_id,spine_source,status
+tata-motors--nexon-ev-45,Tata Motors,Nexon.ev 45,4W,tata-nexon-om,warranty_dataset,active
+tata-motors--harrier-ev,Tata Motors,Harrier.ev,4W,tata-harrier-om,warranty_dataset,active
+tata-motors--curvv-ev,Tata Motors,Curvv.ev,4W,tata-curvv-om,warranty_dataset,active
+tata-motors--punch-ev-40,Tata Motors,Punch.ev 40,4W,tata-punch-om,warranty_dataset,active
+tata-motors--tiago-ev-24,Tata Motors,Tiago.ev 24,4W,tata-tiago-om,warranty_dataset,active
+tata-motors--sierra-ev,Tata Motors,Sierra.ev,4W,tata-sierra-om,warranty_dataset,active
+tata-motors--tigor-ev,Tata Motors,Tigor.ev,4W,tata-tigor-om,warranty_dataset,active
+tata-motors--nexon-ev-30,Tata Motors,Nexon.ev 30,4W,tata-warranty-web,warranty_dataset,active
+tata-motors--tiago-ev-19-2,Tata Motors,Tiago.ev 19.2,4W,tata-warranty-web,warranty_dataset,active
+tata-motors--punch-ev-35,Tata Motors,Punch.ev 35,4W,tata-warranty-web,warranty_dataset,active
+mahindra--be-6,Mahindra,BE 6,4W,mahindra-be6,warranty_dataset,active
+mahindra--be-6-fe,Mahindra,BE 6 FE,4W,mahindra-be6fe,warranty_dataset,active
+mahindra--xev-9e,Mahindra,XEV 9e,4W,mahindra-xev9e,warranty_dataset,active
+mahindra--xev-9s,Mahindra,XEV 9S,4W,mahindra-xev9s,warranty_dataset,active
+mahindra--xuv400,Mahindra,XUV400,4W,mahindra-xuv400-brochure,warranty_dataset,active
+mahindra--xuv-3xo-ev,Mahindra,XUV 3XO EV,4W,mahindra-care,warranty_dataset,active
+jsw-mg-motor-india--zs-ev,JSW MG Motor India,ZS EV,4W,mg-zsev,warranty_dataset,active
+jsw-mg-motor-india--comet-ev,JSW MG Motor India,Comet EV,4W,mg-comet,warranty_dataset,active
+jsw-mg-motor-india--windsor-ev,JSW MG Motor India,Windsor EV,4W,mg-windsor,warranty_dataset,active
+hyundai-motor-indi--ioniq-5,Hyundai Motor India,IONIQ 5,4W,hyundai-ioniq5-bro,warranty_dataset,active
+hyundai-motor-indi--creta-electric,Hyundai Motor India,Creta Electric,4W,hyundai-creta-page,warranty_dataset,active
+kia-india--ev6,Kia India,EV6,4W,kia-ev6-om,warranty_dataset,active
+kia-india--ev9,Kia India,EV9,4W,kia-ev6-om,warranty_dataset,active
+kia-india--carens-clavis-ev,Kia India,Carens Clavis EV,4W,kia-ev-owners,warranty_dataset,active
+kia-india--syros-ev,Kia India,Syros EV,4W,kia-ev-owners,warranty_dataset,active
+byd-india--atto-3,BYD India,Atto 3,4W,byd-atto3-warranty-policy,warranty_dataset,active
+citroen-india--ec3-personal,Citroen India,eC3 personal,4W,citroen-warranty,warranty_dataset,active
+citroen-india--ec3-commercial,Citroen India,eC3 commercial,4W,citroen-warranty,warranty_dataset,active
+maruti-suzuki--e-vitara,Maruti Suzuki,e VITARA,4W,maruti-evitara-pr,warranty_dataset,active
+toyota-kirloskar-m--bev-range,Toyota Kirloskar Motor,BEV range,4W,toyota-warranty,warranty_dataset,superseded_by_split
+mercedes-benz-indi--eqa-eqb-eqc-eqg,Mercedes-Benz India,EQA / EQB / EQC / EQG,4W,mb-eq-warranty,warranty_dataset,active
+bmw-india--bev-range,BMW India,BEV range,4W,bmw-warranty,warranty_dataset,superseded_by_split
+volvo-india--bev-range,Volvo India,BEV range,4W,volvo-warranty,warranty_dataset,superseded_by_split
+ather-energy--450x-450s-rizta,Ather Energy,450X / 450S / Rizta,2W,ather-warranty,warranty_dataset,superseded_by_split
+ather-energy--450-apex,Ather Energy,450 Apex,2W,ather-warranty,warranty_dataset,active
+ather-energy--eight70-paid-extension,Ather Energy,Eight70 paid extension,2W,ather-faq,warranty_dataset,not_a_vehicle
+ola-electric--s1-range,Ola Electric,S1 range,2W,ola-tnc,warranty_dataset,superseded_by_split
+tvs-motor--iqube,TVS Motor,iQube,2W,tvs-iqube-om,warranty_dataset,active
+bajaj-auto--chetak,Bajaj Auto,Chetak,2W,bajaj-chetak-tc,warranty_dataset,superseded_by_split
+hero-motocorp--vida-v1-vx2,Hero MotoCorp,VIDA V1 / VX2,2W,vida-warranty,warranty_dataset,superseded_by_split
+ampere-greaves--nexus-magnus-neo-magnus-grand,Ampere (Greaves),Nexus / Magnus Neo / Magnus Grand,2W,ampere-warranty,warranty_dataset,superseded_by_split
+revolt-motors--rv400,Revolt Motors,RV400,2W,revolt-rv400,warranty_dataset,active
+river--indie,River,Indie,2W,river-warranty,warranty_dataset,active
+mahindra-last-mile--treo,Mahindra Last Mile Mobility,Treo,3W,mahindra-treo,warranty_dataset,active
+piaggio--ape-e-city-fx-max,Piaggio,Ape E-City FX Max,3W,piaggio-apemax,warranty_dataset,renamed_see_ape-e-city-maxx
+altigreen--neev,Altigreen,neEV,3W,altigreen-warranty,warranty_dataset,superseded_by_split
+altigreen-exponent--neev-tez,Altigreen / Exponent,neEV TEZ,3W,altigreen-tez,warranty_dataset,active
+ultraviolette--f77,Ultraviolette,F77,2W,ultraviolette-f77-page,warranty_dataset,active
+ultraviolette--tesseract,Ultraviolette,Tesseract,2W,ultraviolette-tesseract-page,warranty_dataset,active
+pmv-electric--eas-e,PMV Electric,EaS-E,4W,pmv-faq,warranty_dataset,active
+audi-india--e-tron-gt-q8-e-tron,Audi India,"e-tron GT, Q8 e-tron",4W,audi-in-warranty,warranty_dataset,active
+euler-motors--hiload-ev,Euler Motors,HiLoad EV,3W,euler-hiload-page,warranty_dataset,active
+strom-motors--r3,Strom Motors,R3,4W,strom-r3-page,warranty_dataset,active
+mercedes-benz-indi--eqs-580-4matic,Mercedes-Benz India,EQS 580 4MATIC,4W,mb-eq-warranty,warranty_dataset,active
+mercedes-benz-indi--eqs-580-suv,Mercedes-Benz India,EQS 580 SUV,4W,mb-eq-warranty,warranty_dataset,active
+mercedes-benz-indi--eqs-53-amg,Mercedes-Benz India,EQS 53 AMG,4W,mb-eq-warranty,warranty_dataset,active
+mercedes-benz-indi--eqe-500-4m-suv,Mercedes-Benz India,EQE 500 4M SUV,4W,mb-eq-warranty,warranty_dataset,active
+mercedes-benz-indi--maybach-eqs-680,Mercedes-Benz India,Maybach EQS 680,4W,mb-eq-warranty,warranty_dataset,active
+tesla-india--model-y-premium-rwd,Tesla India,Model Y Premium RWD,4W,tesla-in-warranty,warranty_dataset,active
+tesla-india--model-y-l,Tesla India,Model Y L,4W,tesla-in-warranty,warranty_dataset,active
+hero-electric--optima-cx-optima-cx-er-nyx-es-nyx-hs500-,Hero Electric,Optima CX / Optima CX ER / NYX ES / NYX HS500 ER / Photon LP,2W,hero-electric-startup-guide,warranty_dataset,active
+hero-electric--glyde,Hero Electric,Glyde,2W,hero-electric-startup-guide,warranty_dataset,active
+hero-electric--velocity,Hero Electric,Velocity,2W,hero-electric-startup-guide,warranty_dataset,active
+byd-india--seal,BYD India,Seal,4W,byd-seal-warranty-policy,warranty_dataset,active
+byd-india--emax-7,BYD India,eMAX 7,4W,byd-emax7-booking-warranty,warranty_dataset,active
+byd-india--sealion-7,BYD India,Sealion 7,4W,byd-sealion7-booking-warranty,warranty_dataset,active
+tata-motors--xpres-t-ev,Tata Motors,XPRES-T EV,4W,tata-xprest-om,warranty_dataset,active
+jsw-mg-motor-india--hector-tomahawk-ev,JSW MG Motor India,Hector Tomahawk EV,4W,NOT_IN_WARRANTY_DATASET,maker_site,active
+ather-energy--450s,Ather Energy,450S,2W,ather-warranty,maker_site_split_of_ather-energy--450x-450s-rizta,active
+ather-energy--450x,Ather Energy,450X,2W,ather-warranty,maker_site_split_of_ather-energy--450x-450s-rizta,active
+ather-energy--rizta-s,Ather Energy,Rizta S,2W,ather-warranty,maker_site_split_of_ather-energy--450x-450s-rizta,active
+ather-energy--rizta-z,Ather Energy,Rizta Z,2W,ather-warranty,maker_site_split_of_ather-energy--450x-450s-rizta,active
+ola-electric--s1-pro-plus-5-2,Ola Electric,S1 Pro+ 5.2 kWh,2W,ola-tnc,maker_site_split_of_ola-electric--s1-range,active
+ola-electric--s1-pro-4,Ola Electric,S1 Pro 4 kWh,2W,ola-tnc,maker_site_split_of_ola-electric--s1-range,active
+ola-electric--s1-pro-3,Ola Electric,S1 Pro 3 kWh,2W,ola-tnc,maker_site_split_of_ola-electric--s1-range,active
+hero-motocorp--vida-vx2-plus,Hero MotoCorp,VIDA VX2 Plus,2W,vida-warranty,maker_site_split_of_hero-motocorp--vida-v1-vx2,active
+hero-motocorp--vida-vx2-go,Hero MotoCorp,VIDA VX2 Go,2W,vida-warranty,maker_site_split_of_hero-motocorp--vida-v1-vx2,active
+hero-motocorp--vida-v2-pro,Hero MotoCorp,VIDA V2 Pro,2W,vida-warranty,maker_site_split_of_hero-motocorp--vida-v1-vx2,active
+hero-motocorp--vida-v2-plus,Hero MotoCorp,VIDA V2 Plus,2W,vida-warranty,maker_site_split_of_hero-motocorp--vida-v1-vx2,active
+ather-energy--konarc,Ather Energy,Konarc,2W,NOT_IN_WARRANTY_DATASET,maker_site,active
+revolt-motors--rvx,Revolt Motors,RVX,2W,NOT_IN_WARRANTY_DATASET,maker_site,active
+revolt-motors--rv1,Revolt Motors,RV1,2W,NOT_IN_WARRANTY_DATASET,maker_site,active
+piaggio--ape-e-city-maxx,Piaggio,Ape E-City MAXX,3W,NOT_IN_WARRANTY_DATASET,maker_site,active
+ampere-greaves--nexus-ex-plus,Ampere (Greaves),Nexus EX+,2W,ampere-warranty,maker_site_split_of_ampere-greaves--nexus-magnus-neo-magnus-grand,active
+ampere-greaves--magnus-neo,Ampere (Greaves),Magnus Neo,2W,ampere-warranty,maker_site_split_of_ampere-greaves--nexus-magnus-neo-magnus-grand,active
+ampere-greaves--magnus-gmax,Ampere (Greaves),Magnus GMAX,2W,ampere-warranty,maker_site_split_of_ampere-greaves--nexus-magnus-neo-magnus-grand,active
+euler-motors--hicity,Euler Motors,HiCity,3W,NOT_IN_WARRANTY_DATASET,maker_document,active
+euler-motors--turbo-ev-1000,Euler Motors,Turbo EV 1000,truck,NOT_IN_WARRANTY_DATASET,maker_document,out_of_scope_pending_truck_programme
+euler-motors--storm-ev-t1500,Euler Motors,Storm EV T1500,truck,NOT_IN_WARRANTY_DATASET,maker_document,out_of_scope_pending_truck_programme
+bajaj-auto--chetak-c3501,Bajaj Auto,Chetak C3501,2W,bajaj-chetak-tc,maker_site_split_of_bajaj-auto--chetak,active
+bajaj-auto--chetak-c3502,Bajaj Auto,Chetak C3502,2W,bajaj-chetak-tc,maker_site_split_of_bajaj-auto--chetak,active
+bajaj-auto--chetak-c3001,Bajaj Auto,Chetak C3001,2W,bajaj-chetak-tc,maker_site_split_of_bajaj-auto--chetak,active
+bajaj-auto--chetak-blue-2903,Bajaj Auto,Chetak Blue 2903,2W,bajaj-chetak-tc,maker_site_split_of_bajaj-auto--chetak,active
+bajaj-auto--chetak-blue-3202,Bajaj Auto,Chetak Blue 3202,2W,bajaj-chetak-tc,maker_site_split_of_bajaj-auto--chetak,active
+toyota-kirloskar-m--urban-cruiser-ebella,Toyota Kirloskar Motor,Urban Cruiser Ebella,4W,toyota-warranty,maker_site,active
+bmw-india--i5-lwb,BMW India,i5 LWB,4W,bmw-warranty,maker_site,active
+bmw-india--i5-m60-xdrive,BMW India,i5 M60 xDrive,4W,bmw-warranty,maker_site,active
+bmw-india--i7-sedan,BMW India,i7 Sedan,4W,bmw-warranty,maker_site,active
+volvo-india--ec40,Volvo India,EC40,4W,volvo-warranty,maker_site,active
+volvo-india--ex30,Volvo India,EX30,4W,volvo-warranty,maker_site,active
+volvo-india--ex90,Volvo India,EX90,4W,volvo-warranty,maker_site,active
+mercedes-benz-indi--cla-electric,Mercedes-Benz India,CLA 200 with EQ Technology,4W,NOT_IN_WARRANTY_DATASET,maker_site,active
+mercedes-benz-indi--g-580-eq,Mercedes-Benz India,G 580 with EQ Technology,4W,NOT_IN_WARRANTY_DATASET,maker_site,active
+tata-motors--punch-ev-30,Tata Motors,Punch.ev 30,4W,NOT_IN_WARRANTY_DATASET,maker_site,active
+bajaj-auto--chetak-c2501,Bajaj Auto,Chetak C2501,2W,NOT_IN_WARRANTY_DATASET,maker_site_split_of_bajaj-auto--chetak,active
+bajaj-auto--chetak-c3503,Bajaj Auto,Chetak C3503,2W,NOT_IN_WARRANTY_DATASET,maker_site_split_of_bajaj-auto--chetak,active
+altigreen--neev-high-deck,Altigreen,neEV High Deck,3W,altigreen-warranty,maker_site_split_of_altigreen--neev,active
+altigreen--neev-low-deck,Altigreen,neEV Low Deck,3W,altigreen-warranty,maker_site_split_of_altigreen--neev,active
+altigreen--neev-bhai,Altigreen,neEV BHAI,3W,altigreen-warranty,maker_site_split_of_altigreen--neev,active
+altigreen--rahi,Altigreen,Rahi,3W,altigreen-warranty,maker_site_split_of_altigreen--neev,active
+vinfast--vf-6,VinFast,VF 6,4W,NOT_IN_WARRANTY_DATASET,maker_document,active
+vinfast--vf-7,VinFast,VF 7,4W,NOT_IN_WARRANTY_DATASET,maker_document,active
+vinfast--vf-mpv7,VinFast,VF MPV7,4W,NOT_IN_WARRANTY_DATASET,maker_document,active
+vinfast--limo-green,VinFast,Limo Green,4W,NOT_IN_WARRANTY_DATASET,maker_document,active

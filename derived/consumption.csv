@@ -1,0 +1,91 @@
+model_id,maker,model,segment,variant,capacity_kwh,capacity_qualifier,certified_km,cycle_normalised,implied_wh_per_km,source_id
+ola-electric--s1-pro-plus-5-2,Ola Electric,S1 Pro+ 5.2 kWh,2W,S1 Pro+ 5.2,5.2,none_stated,320,IDC,16.2,ola-s1-pro-page
+ola-electric--s1-pro-4,Ola Electric,S1 Pro 4 kWh,2W,S1 Pro 4,4,none_stated,242,IDC,16.5,ola-s1-pro-page
+ola-electric--s1-pro-3,Ola Electric,S1 Pro 3 kWh,2W,S1 Pro 3,3,none_stated,176,IDC,17.0,ola-s1-pro-page
+ampere-greaves--magnus-neo,Ampere (Greaves),Magnus Neo,2W,Magnus Neo,2.3,none_stated,125,IDC,18.4,ampere-magnus-neo
+ather-energy--konarc,Ather Energy,Konarc,2W,Konarc S 100 km,2.1,installed,100,IDC,21.0,ather-konarc-specs
+ampere-greaves--magnus-gmax,Ampere (Greaves),Magnus GMAX,2W,Magnus GMax,3,none_stated,142,IDC,21.1,ampere-magnus-gmax
+ather-energy--450-apex,Ather Energy,450 Apex,2W,450 Apex 3.5 kWh,3.5,installed,165,IDC,21.2,ather-450-specs
+ather-energy--konarc,Ather Energy,Konarc,2W,Konarc S 125 km,2.7,installed,125,IDC,21.6,ather-konarc-specs
+ultraviolette--tesseract,Ultraviolette,Tesseract,2W,Tesseract 3.5,3.5,none_stated,162,IDC,21.6,uv-tesseract-page
+revolt-motors--rv400,Revolt Motors,RV400,2W,RV400,3.24,none_stated,150,IDC,21.6,revolt-rv400-page
+ather-energy--konarc,Ather Energy,Konarc,2W,Konarc S 161 km,3.5,installed,161,IDC,21.7,ather-konarc-specs
+ather-energy--450s,Ather Energy,450S,2W,450S 3.5 kWh,3.5,installed,161,IDC,21.7,ather-450-specs
+ather-energy--450x,Ather Energy,450X,2W,450X 3.5 kWh,3.5,installed,161,IDC,21.7,ather-450-specs
+ather-energy--rizta-s,Ather Energy,Rizta S,2W,Rizta S 3.5 kWh,3.5,installed,161,IDC,21.7,ather-rizta-specs
+ather-energy--rizta-z,Ather Energy,Rizta Z,2W,Rizta Z 3.5 kWh,3.5,installed,161,IDC,21.7,ather-rizta-specs
+ampere-greaves--nexus-ex-plus,Ampere (Greaves),Nexus EX+,2W,Nexus EX+,3,none_stated,136,IDC,22.1,ampere-nexus-page
+bajaj-auto--chetak-c2501,Bajaj Auto,Chetak C2501,2W,C2501,2.5,none_stated,113,IDC,22.1,chetak-c2501-page
+ultraviolette--tesseract,Ultraviolette,Tesseract,2W,Tesseract 5,5,none_stated,220,IDC,22.7,uv-tesseract-page
+bajaj-auto--chetak-c3501,Bajaj Auto,Chetak C3501,2W,C3501,3.5,none_stated,153,IDC,22.9,chetak-c3501-page
+bajaj-auto--chetak-c3502,Bajaj Auto,Chetak C3502,2W,C3502,3.5,none_stated,153,IDC,22.9,chetak-c3502-page
+ultraviolette--tesseract,Ultraviolette,Tesseract,2W,Tesseract 6,6,none_stated,261,IDC,23.0,uv-tesseract-page
+ather-energy--450x,Ather Energy,450X,2W,450X 2.9 kWh,2.9,installed,126,IDC,23.0,ather-450-specs
+bajaj-auto--chetak-c3503,Bajaj Auto,Chetak C3503,2W,C3503,3.5,none_stated,151,IDC,23.2,chetak-c3503-page
+hero-motocorp--vida-vx2-plus,Hero MotoCorp,VIDA VX2 Plus,2W,3.4 kWh,3.4,none_stated,146,IDC,23.3,vida-vx2-plus
+hero-motocorp--vida-vx2-go,Hero MotoCorp,VIDA VX2 Go,2W,Go 3.4 kWh,3.4,none_stated,146,IDC,23.3,vida-vx2-go
+hero-motocorp--vida-vx2-plus,Hero MotoCorp,VIDA VX2 Plus,2W,4.4 kWh,4.4,none_stated,187,IDC,23.5,vida-vx2-plus
+hero-motocorp--vida-v2-pro,Hero MotoCorp,VIDA V2 Pro,2W,V2 Pro,3.9,none_stated,165,IDC,23.6,vida-v2-pro
+bajaj-auto--chetak-c3001,Bajaj Auto,Chetak C3001,2W,C3001,3,none_stated,127,IDC,23.6,chetak-c3001-page
+hero-motocorp--vida-vx2-go,Hero MotoCorp,VIDA VX2 Go,2W,Go 2.2 RQ,2.2,none_stated,93,IDC,23.7,vida-vx2-go
+hero-motocorp--vida-v2-plus,Hero MotoCorp,VIDA V2 Plus,2W,V2 Plus,3.4,none_stated,143,IDC,23.8,vida-v2-plus
+ather-energy--450s,Ather Energy,450S,2W,450S 2.9 kWh,2.9,installed,122,IDC,23.8,ather-450-specs
+hero-motocorp--vida-vx2-go,Hero MotoCorp,VIDA VX2 Go,2W,Go 3.1 kWh,3.1,none_stated,127,IDC,24.4,vida-vx2-go
+river--indie,River,Indie,2W,Indie,4,none_stated,160,IDC,25.0,river-indie-specs
+ultraviolette--f77,Ultraviolette,F77,2W,F77 Mach 2,10.3,none_stated,231,WMTC,44.6,uv-f77-page
+mahindra-last-mile--treo,Mahindra Last Mile Mobility,Treo,3W,Treo,7.4,none_stated,139,ARAI_UNSPECIFIED_CYCLE,53.2,mahindra-treo-page
+altigreen--neev-bhai,Altigreen,neEV BHAI,3W,neEV BHAI,9.85,none_stated,131,ARAI_UNSPECIFIED_CYCLE,75.2,altigreen-neev-bhai
+euler-motors--hiload-ev,Euler Motors,HiLoad EV,3W,HiLoad EV,13,none_stated,170,IDC,76.5,euler-hiload-brochure
+altigreen--neev-high-deck,Altigreen,neEV High Deck,3W,neEV High Deck,11,none_stated,153,NOT_NAMED,71.9,altigreen-neev-high-deck
+altigreen--neev-high-deck,Altigreen,neEV High Deck,3W,neEV High Deck,11,none_stated,151,NOT_NAMED,72.8,altigreen-neev-high-deck
+altigreen--neev-low-deck,Altigreen,neEV Low Deck,3W,neEV Low Deck,11,none_stated,151,NOT_NAMED,72.8,altigreen-neev-low-deck
+altigreen--neev-bhai,Altigreen,neEV BHAI,3W,neEV BHAI,9.85,none_stated,135,NOT_NAMED,73.0,altigreen-neev-bhai
+altigreen--rahi,Altigreen,Rahi,3W,Rahi,11,none_stated,146,NOT_NAMED,75.3,altigreen-rahi
+toyota-kirloskar-m--urban-cruiser-ebella,Toyota Kirloskar Motor,Urban Cruiser Ebella,4W,61 kWh,61,none_stated,543,AIS_040_REV1,112.3,toyota-ebella-page
+jsw-mg-motor-india--comet-ev,JSW MG Motor India,Comet EV,4W,Comet EV,17.4,none_stated,230,ARAI_UNSPECIFIED_CYCLE,75.7,mg-comet-page
+citroen-india--ec3-personal,Citroen India,eC3 personal,4W,29.2,29.2,none_stated,330,ARAI_UNSPECIFIED_CYCLE,88.5,citroen-ec3x-brochure
+citroen-india--ec3-commercial,Citroen India,eC3 commercial,4W,eC3X commercial use,29.2,none_stated,330,ARAI_UNSPECIFIED_CYCLE,88.5,citroen-ec3x-commercial
+maruti-suzuki--e-vitara,Maruti Suzuki,e VITARA,4W,61 kWh,61,none_stated,543,ARAI_UNSPECIFIED_CYCLE,112.3,maruti-evitara-nexa
+toyota-kirloskar-m--urban-cruiser-ebella,Toyota Kirloskar Motor,Urban Cruiser Ebella,4W,61 kWh,61,none_stated,543,MAKER_OWN_MEASURE,112.3,toyota-ebella-page
+kia-india--syros-ev,Kia India,Syros EV,4W,42 kWh,42,none_stated,443,MIDC_FULL,94.8,kia-syros-brochure
+kia-india--syros-ev,Kia India,Syros EV,4W,51.4 kWh,51.4,none_stated,526,MIDC_FULL,97.7,kia-syros-brochure
+kia-india--carens-clavis-ev,Kia India,Carens Clavis EV,4W,51.4 Extended Range,51.4,none_stated,490,MIDC_FULL,104.9,kia-clavis-showroom-page
+kia-india--ev6,Kia India,EV6,4W,EV6 GT-Line,84,none_stated,663,MIDC_FULL,126.7,kia-ev6-brochure
+kia-india--ev9,Kia India,EV9,4W,EV9,99.8,none_stated,561,MIDC_FULL,177.9,kia-ev9-brochure
+tata-motors--punch-ev-30,Tata Motors,Punch.ev 30,4W,Punch.ev 30,30,none_stated,375,MIDC_P1P2,80.0,tata-punch-brochure-june
+tata-motors--punch-ev-40,Tata Motors,Punch.ev 40,4W,Punch.ev 40,40,none_stated,468,MIDC_P1P2,85.5,tata-punch-brochure-june
+tata-motors--nexon-ev-45,Tata Motors,Nexon.ev 45,4W,45,45,none_stated,489,MIDC_P1P2,92.0,tata-nexon-brochure-oct2026
+hyundai-motor-indi--creta-electric,Hyundai Motor India,Creta Electric,4W,42,42,none_stated,420,MIDC_P1P2,100.0,hyundai-creta-ev-specpage
+hyundai-motor-indi--creta-electric,Hyundai Motor India,Creta Electric,4W,51.4,51.4,none_stated,510,MIDC_P1P2,100.8,hyundai-creta-ev-specpage
+mahindra--be-6,Mahindra,BE 6,4W,BE 6 SPORTEQ 59 kWh,59,none_stated,573,MIDC_P1P2,103.0,mahindra-be6-sporteq
+kia-india--carens-clavis-ev,Kia India,Carens Clavis EV,4W,42,42,none_stated,404,MIDC_P1P2,104.0,kia-clavis-brochure
+kia-india--carens-clavis-ev,Kia India,Carens Clavis EV,4W,51.4 Extended Range,51.4,none_stated,490,MIDC_P1P2,104.9,kia-clavis-brochure
+mahindra--be-6,Mahindra,BE 6,4W,BE 6 SPORTEQ 70 kWh,70,none_stated,651,MIDC_P1P2,107.5,mahindra-be6-sporteq
+tata-motors--nexon-ev-30,Tata Motors,Nexon.ev 30,4W,30,30,none_stated,275,MIDC_P1P2,109.1,tata-nexon-brochure-oct2026
+mahindra--be-6,Mahindra,BE 6,4W,BE 6 SPORTEQ 79 kWh,79,none_stated,708,MIDC_P1P2,111.6,mahindra-be6-sporteq
+mahindra--xev-9e,Mahindra,XEV 9e,4W,59,59,none_stated,522,MIDC_P1P2,113.0,mahindra-xev9e-brochure
+mahindra--xev-9s,Mahindra,XEV 9S,4W,59 kWh,59,none_stated,521,MIDC_P1P2,113.2,mahindra-xev9s-brochure
+jsw-mg-motor-india--windsor-ev,JSW MG Motor India,Windsor EV,4W,38,38,none_stated,332,MIDC_P1P2,114.5,mg-windsor-brochure
+mahindra--xev-9s,Mahindra,XEV 9S,4W,79 kWh,79,none_stated,679,MIDC_P1P2,116.3,mahindra-xev9s-brochure
+vinfast--vf-mpv7,VinFast,VF MPV7,4W,VF MPV7,60.13,usable,517,MIDC_P1P2,116.3,vinfast-mpv7-brochure
+mahindra--xev-9s,Mahindra,XEV 9S,4W,70 kWh,70,none_stated,600,MIDC_P1P2,116.7,mahindra-xev9s-brochure
+vinfast--limo-green,VinFast,Limo Green,4W,Limo Green,60.13,usable,512,MIDC_P1P2,117.4,vinfast-limo-brochure
+jsw-mg-motor-india--windsor-ev,JSW MG Motor India,Windsor EV,4W,52.9,52.9,none_stated,449,MIDC_P1P2,117.8,mg-windsor-brochure
+mahindra--xev-9e,Mahindra,XEV 9e,4W,79,79,none_stated,656,MIDC_P1P2,120.4,mahindra-xev9e-brochure
+vinfast--vf-6,VinFast,VF 6,4W,VF 6 Earth,59.6,usable,468,MIDC_P1P2,127.4,vinfast-vf6-brochure
+vinfast--vf-6,VinFast,VF 6,4W,VF 6 Wind,59.6,usable,463,MIDC_P1P2,128.7,vinfast-vf6-brochure
+vinfast--vf-7,VinFast,VF 7,4W,VF 7 Wind,70,usable,532,MIDC_P1P2,131.6,vinfast-vf7-brochure
+vinfast--vf-7,VinFast,VF 7,4W,VF 7 Earth,59.6,usable,438,MIDC_P1P2,136.1,vinfast-vf7-brochure
+vinfast--vf-7,VinFast,VF 7,4W,VF 7 Sky,70,usable,510,MIDC_P1P2,137.3,vinfast-vf7-brochure
+mahindra--xuv400,Mahindra,XUV400,4W,EL PRO 39.4,39.4,none_stated,456,MIDC_P1_ONLY,86.4,mahindra-xuv400-brochure
+mahindra--xuv400,Mahindra,XUV400,4W,EC PRO 34.5,34.5,none_stated,375,MIDC_P1_ONLY,92.0,mahindra-xuv400-brochure
+mercedes-benz-indi--eqs-580-4matic,Mercedes-Benz India,EQS 580 4MATIC,4W,EQS 580 4MATIC,107.8,usable,813,MIDC_UNSPECIFIED,132.6,mercedes-eqs-brochure
+jsw-mg-motor-india--zs-ev,JSW MG Motor India,ZS EV,4W,ZS EV,50.3,none_stated,461,NOT_NAMED,109.1,mg-zsev-page
+jsw-mg-motor-india--windsor-ev,JSW MG Motor India,Windsor EV,4W,Windsor EV 52.9 page,52.9,none_stated,449,NOT_NAMED,117.8,mg-windsor-page
+jsw-mg-motor-india--hector-tomahawk-ev,JSW MG Motor India,Hector Tomahawk EV,4W,Hector Tomahawk EV,69.2,none_stated,517,NOT_NAMED,133.8,mg-hector-tomahawk-page
+mercedes-benz-indi--eqs-580-4matic,Mercedes-Benz India,EQS 580 4MATIC,4W,EQS 580 4MATIC,107.8,usable,693,NOT_NAMED,155.6,mercedes-eqs-brochure
+mercedes-benz-indi--cla-electric,Mercedes-Benz India,CLA 200 with EQ Technology,4W,CLA 200,58,usable,542,WLTP,107.0,mb-cla-electric-page
+mercedes-benz-indi--eqs-53-amg,Mercedes-Benz India,EQS 53 AMG,4W,AMG EQS 53 4MATIC+,107.8,usable,580,WLTP,185.9,mercedes-amg-eqs53-brochure
+euler-motors--turbo-ev-1000,Euler Motors,Turbo EV 1000,truck,Turbo EV 1000 Maxx,19.2,none_stated,267,ARAI_UNSPECIFIED_CYCLE,71.9,euler-turbo-brochure
+euler-motors--turbo-ev-1000,Euler Motors,Turbo EV 1000,truck,Turbo EV 1000 City,15.36,none_stated,197,ARAI_UNSPECIFIED_CYCLE,78.0,euler-turbo-brochure
+euler-motors--turbo-ev-1000,Euler Motors,Turbo EV 1000,truck,Turbo EV 1000 Fast Charge,16,none_stated,200,ARAI_UNSPECIFIED_CYCLE,80.0,euler-turbo-brochure

@@ -1,0 +1,17 @@
+# Source documents stay out of git. Every row in data/sources.csv carries the sha256 of the file
+# it was read in, which is the whole point of that column: it does not bring the file back, it
+# lets anyone who obtains a copy by any means prove it is the same file. The companion warranty
+# dataset carries no PDFs either, for the same reason.
+#
+# 126 MB of maker brochures and owner's manuals in git history would also make the repo painful
+# to clone for the people most likely to want it.
+source-documents/
+
+# Page renders made while reading a document with no text layer. Derived, reproducible with
+# pdftoppm, and never a source of truth.
+**/_render/
+**/_verify/
+
+# Python bytecode
+__pycache__/
+*.pyc

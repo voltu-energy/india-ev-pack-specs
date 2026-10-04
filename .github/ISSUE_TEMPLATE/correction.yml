@@ -1,0 +1,31 @@
+name: Correction
+description: A figure in this dataset is wrong, stale, or missing its evidence
+labels: [correction]
+body:
+  - type: input
+    id: row
+    attributes:
+      label: Which row
+      description: The model_id, and the file it is in
+    validations:
+      required: true
+  - type: input
+    id: document
+    attributes:
+      label: Document URL
+      description: The maker's own page or PDF
+    validations:
+      required: true
+  - type: textarea
+    id: wording
+    attributes:
+      label: The wording as printed
+      description: Copy it exactly, including the row label and units, and say which page
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date you read it
+    validations:
+      required: true

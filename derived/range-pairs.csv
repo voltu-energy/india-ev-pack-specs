@@ -1,0 +1,33 @@
+model_id,maker,segment,variant,certified_km,real_world_km,gap_percent,real_to_certified,certified_is_multiple_of_5,real_world_is_multiple_of_5,certified_source,real_world_source
+altigreen--neev-high-deck,Altigreen,3W,neEV High Deck,151,120,21,0.795,no,yes,altigreen-neev-high-deck,altigreen-neev-high-deck
+altigreen--neev-low-deck,Altigreen,3W,neEV Low Deck,151,120,21,0.795,no,yes,altigreen-neev-low-deck,altigreen-neev-low-deck
+altigreen--neev-bhai,Altigreen,3W,neEV BHAI,135,100,26,0.741,yes,yes,altigreen-neev-bhai,altigreen-neev-bhai
+ather-energy--450s,Ather Energy,2W,450S 2.9 kWh,122,105,14,0.861,no,yes,ather-450-specs,ather-450-specs
+ather-energy--450x,Ather Energy,2W,450X 2.9 kWh,126,105,17,0.833,no,yes,ather-450-specs,ather-450-specs
+ather-energy--konarc,Ather Energy,2W,Konarc S 161 km,161,130,19,0.807,no,yes,ather-konarc-specs,ather-konarc-specs
+ather-energy--450s,Ather Energy,2W,450S 3.5 kWh,161,130,19,0.807,no,yes,ather-450-specs,ather-450-specs
+ather-energy--450x,Ather Energy,2W,450X 3.5 kWh,161,130,19,0.807,no,yes,ather-450-specs,ather-450-specs
+ather-energy--rizta-s,Ather Energy,2W,Rizta S 2.7 or 2.9 kWh,123,100,19,0.813,no,yes,ather-rizta-specs,ather-rizta-specs
+ather-energy--rizta-z,Ather Energy,2W,Rizta Z 2.7 or 2.9 kWh,123,100,19,0.813,no,yes,ather-rizta-specs,ather-rizta-specs
+ather-energy--konarc,Ather Energy,2W,Konarc S 100 km,100,80,20,0.800,yes,yes,ather-konarc-specs,ather-konarc-specs
+ather-energy--konarc,Ather Energy,2W,Konarc S 125 km,125,100,20,0.800,yes,yes,ather-konarc-specs,ather-konarc-specs
+ather-energy--450-apex,Ather Energy,2W,450 Apex 3.5 kWh,165,130,21,0.788,yes,yes,ather-450-specs,ather-450-specs
+ather-energy--rizta-s,Ather Energy,2W,Rizta S 3.5 kWh,161,125,22,0.776,no,yes,ather-rizta-specs,ather-rizta-specs
+ather-energy--rizta-z,Ather Energy,2W,Rizta Z 3.5 kWh,161,125,22,0.776,no,yes,ather-rizta-specs,ather-rizta-specs
+euler-motors--hicity,Euler Motors,3W,HiCity TR,200,150,25,0.750,yes,yes,euler-hicity-brochure,euler-hicity-brochure
+euler-motors--hiload-ev,Euler Motors,3W,HiLoad EV,170,120,29,0.706,yes,yes,euler-hiload-brochure,euler-hiload-brochure
+euler-motors--turbo-ev-1000,Euler Motors,truck,Turbo EV 1000 Fast Charge,200,140,30,0.700,yes,yes,euler-turbo-brochure,euler-turbo-brochure
+euler-motors--turbo-ev-1000,Euler Motors,truck,Turbo EV 1000 City,197,135,31,0.685,no,yes,euler-turbo-brochure,euler-turbo-brochure
+euler-motors--turbo-ev-1000,Euler Motors,truck,Turbo EV 1000 Maxx,267,180,33,0.674,no,yes,euler-turbo-brochure,euler-turbo-brochure
+euler-motors--storm-ev-t1500,Euler Motors,truck,Storm EV T1500,210,140,33,0.667,yes,yes,euler-storm-brochure,euler-storm-brochure
+jsw-mg-motor-india--zs-ev,JSW MG Motor India,4W,ZS EV,461,420,9,0.911,no,yes,mg-zsev-page,mg-zsev-page
+jsw-mg-motor-india--windsor-ev,JSW MG Motor India,4W,Windsor EV 52.9 page,449,400,11,0.891,no,yes,mg-windsor-page,mg-windsor-page
+jsw-mg-motor-india--comet-ev,JSW MG Motor India,4W,Comet EV,230,200,13,0.870,yes,yes,mg-comet-page,mg-comet-page
+mahindra--be-6,Mahindra,4W,BE 6 SPORTEQ 79 kWh,708,500,29,0.706,no,yes,mahindra-be6-sporteq,mahindra-be6-sporteq
+mahindra--be-6,Mahindra,4W,BE 6 SPORTEQ 59 kWh,573,400,30,0.698,no,yes,mahindra-be6-sporteq,mahindra-be6-sporteq
+mahindra--be-6,Mahindra,4W,BE 6 SPORTEQ 70 kWh,651,450,31,0.691,no,yes,mahindra-be6-sporteq,mahindra-be6-sporteq
+mahindra-last-mile--treo,Mahindra Last Mile Mobility,3W,Treo,139,110,21,0.791,no,yes,mahindra-treo-page,mahindra-treo-page
+tata-motors--nexon-ev-30,Tata Motors,4W,30,275,230,16,0.836,yes,yes,tata-nexon-brochure-oct2026,tata-nexon-brochure-oct2026
+tata-motors--nexon-ev-45,Tata Motors,4W,45,489,375,23,0.767,no,yes,tata-nexon-brochure-oct2026,tata-nexon-brochure-oct2026
+tata-motors--punch-ev-40,Tata Motors,4W,Punch.ev 40,468,355,24,0.759,no,yes,tata-punch-brochure-june,tata-punch-brochure-june
+tata-motors--punch-ev-30,Tata Motors,4W,Punch.ev 30,375,275,27,0.733,yes,yes,tata-punch-brochure-june,tata-punch-brochure-june
